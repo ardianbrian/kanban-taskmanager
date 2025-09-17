@@ -11,6 +11,10 @@ Features drag & drop, add/delete tasks, move tasks between columns, and responsi
 - Drag & Drop tasks across columns
 - Responsive design with TailwindCSS
 
+## 📸 Screenshots
+
+![Kanban Board](./screenshots/kanban-ui.png)
+
 ## 🛠️ Tech Stack
 
 - React 18 + TypeScript
