@@ -1,4 +1,4 @@
-# 📝 Kanban Task Manager (React + TypeScript + Tailwind)
+# 📝 Kanban Task Manager (React + TypeScript + Tailwind) by Ardian
 
 A simple Kanban board built with React, TypeScript, and TailwindCSS.  
 Features drag & drop, add/delete tasks, move tasks between columns, and responsive design.
